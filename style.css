@@ -1,0 +1,100 @@
+#profile-card {
+    max-width: 350px;
+    margin: 50px auto;
+    text-align: center;
+    background-color: #ffffff;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 25px;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+
+header img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid maroon;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+
+h1 {
+    margin: 10px 0;
+    color: #222;
+    font-size: 22px;
+}
+
+
+.role {
+    color: maroon;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+
+nav {
+    margin: 20px 0;
+}
+
+nav a {
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    background-color: white; 
+    color: #000; 
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #e2dddd;
+    transform: scale(1.05);
+}
+
+
+footer {
+    margin-top: 25px;
+}
+
+
+.social-links {
+    margin-bottom: 10px;
+}
+
+.social-links a {
+    font-size: 24px;
+    margin: 0 10px;
+    transition: transform 0.3s ease;
+}
+
+
+.social-links a[title="Facebook"] i {
+    color: #1877F2; 
+}
+
+.social-links a[title="Instagram"] i {
+    color: #E4405F; 
+}
+
+.social-links a[title="LinkedIn"] i {
+    color: #0077B5; 
+}
+
+.social-links a[title="GitHub"] i {
+    color: #171515; 
+}
+
+.social-links a:hover {
+    transform: scale(1.2);
+}
+
+
+footer small {
+    color: #555;
+    font-size: 12px;
+}
